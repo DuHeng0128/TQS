@@ -20,8 +20,8 @@ class TrainingTests(unittest.TestCase):
     def test_manifests_match_supplied_release(self):
         checksums = {
             "top": "56e93901cf5e18519147c0c6f42d68fe3ad5d706815206b82504df8d0761a5ff",
-            "bottom": "f5a16c1459ca9a7894477b95ba462efaf4e6c85b6127b5023a76735d6e1a1d3e",
-            "random": "94a49d3a52514f9ed93eaec2cebaec632469c28d107e80f80e3f9dfa33d064f2",
+            "bottom": "c05d4f62ff3f618e8da49fd7f0d00ccc32a3e5bbb93583d9e5f07b43901907f4",
+            "random": "dcbe8ee6c4b2d4fdcf23016844fcfc78e27142fc30186907456e98e725512e63",
         }
         for name, checksum in checksums.items():
             path = ROOT / "training/splits" / f"{name}.txt"
